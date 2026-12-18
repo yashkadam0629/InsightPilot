@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InsightPilot</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark"></span>InsightPilot <small>agentic customer &amp; marketing analyst</small></div>
+  <nav id="tabs"><button data-tab="ask" class="on">Ask</button><button data-tab="bench">Benchmark</button></nav>
+</header>
+<main>
+  <section id="ask" class="tab on">
+    <form id="f">
+      <input id="q" autocomplete="off" placeholder="Ask a business question, e.g. Why are our customers leaving?">
+      <button class="primary">Ask</button>
+    </form>
+    <div id="chips"></div>
+    <div id="status" class="muted"></div>
+    <div id="out"></div>
+  </section>
+  <section id="bench" class="tab">
+    <h2>Benchmark</h2>
+    <p class="muted" id="bconf"></p>
+    <div id="btab"></div>
+    <div class="figs" id="figs"></div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
